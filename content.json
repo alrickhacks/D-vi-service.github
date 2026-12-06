@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "products": [
+    {
+      "id": "dvi-liqueur",
+      "name": "D'vi Liqueur",
+      "category": "Liqueur",
+      "price": 4000,
+      "stock": 20,
+      "description": "Liqueur à base de souchet, fabriquée au Togo.",
+      "visible": true
+    },
+    {
+      "id": "pagne-1",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-2",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-3",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-4",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-5",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-6",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-7",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    },
+    {
+      "id": "pagne-8",
+      "name": "Pagne",
+      "category": "Pagne",
+      "price": 9000,
+      "stock": 10,
+      "description": "Pagne de qualité.",
+      "visible": true
+    }
+  ]
+}
